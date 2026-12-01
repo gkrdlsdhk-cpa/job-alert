@@ -270,7 +270,8 @@
     "55694096": "[삼정KPMG] 품질관리실(Audit Innovation) 소프트웨어 엔지니어",
     "55703678": "[딜로이트안진회계법인]회계감사부문 AIS(계리 전문 조직) 신입",
     "55708472": "[딜로이트안진회계법인] 경영자문부문 F&R 분쟁지원 컨설턴트",
-    "55658928": "[삼일회계법인] Fulcrum GC(Global Coordination) 인턴 채용"
+    "55658928": "[삼일회계법인] Fulcrum GC(Global Coordination) 인턴 채용",
+    "55716963": "감사부문 RPM(Resource Planning Management)팀 운영관리 계약직"
   },
   "notified_fingerprints": {
     "53853883": [
@@ -1297,6 +1298,9 @@
     ],
     "55658928": [
       "[삼일회계법인] Fulcrum GC(Global Coordination) 인턴 채용"
+    ],
+    "55716963": [
+      "감사부문 RPM(Resource Planning Management)팀 운영관리 계약직"
     ]
   }
 }
