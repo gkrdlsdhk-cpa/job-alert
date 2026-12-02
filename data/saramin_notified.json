@@ -274,7 +274,8 @@
     "55716963": "감사부문 RPM(Resource Planning Management)팀 운영관리 계약직",
     "55728789": "[삼일회계법인] Deals 업무 인턴 채용",
     "55732625": "감사부문 포렌식팀 인턴",
-    "55732957": "전략·재무자문부문 IT M&A & Transformation Consultant"
+    "55732957": "전략·재무자문부문 IT M&A & Transformation Consultant",
+    "55720886": "[딜로이트안진회계법인] 회계감사부문 Talent Journey팀 계약직"
   },
   "notified_fingerprints": {
     "53853883": [
@@ -1314,6 +1315,9 @@
     ],
     "55732957": [
       "전략·재무자문부문 IT M&A & Transformation Consultant"
+    ],
+    "55720886": [
+      "[딜로이트안진회계법인] 회계감사부문 Talent Journey팀 계약직"
     ]
   }
 }
