@@ -287,7 +287,8 @@
     "55817379": "[삼일회계법인]Deals Cross-border CF팀 일본 M&A 전문 인력채용",
     "55818402": "EY한영 마켓부문 사업지원팀 정규전환형 인턴",
     "55820083": "[삼일회계법인] IT DD & IT Separation 컨설턴트",
-    "55829332": "감사부문 RPM(Resource Planning Management)팀 운영관리 계약직"
+    "55829332": "감사부문 RPM(Resource Planning Management)팀 운영관리 계약직",
+    "55841346": "[삼일회계법인]글로벌 섹터(Global Sector) 업무 인턴 채용"
   },
   "notified_fingerprints": {
     "53853883": [
@@ -1384,6 +1385,9 @@
     ],
     "55829332": [
       "감사부문 RPM(Resource Planning Management)팀 운영관리 계약직"
+    ],
+    "55841346": [
+      "[삼일회계법인]글로벌 섹터(Global Sector) 업무 인턴 채용"
     ]
   }
 }
